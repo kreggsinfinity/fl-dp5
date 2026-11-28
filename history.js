@@ -395,6 +395,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.53,
     "video_file": "podcast_ep44_20261127_224933.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 45,
+    "topic": "The Nuance Navigator: Mastering Subtlety in Expressing Disagreement",
+    "date": "2026-11-28T22:05:13.805479",
+    "duration_sec": 1434.82,
+    "duration_min": 23.91,
+    "video_file": "podcast_ep45_20261128_214915.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
