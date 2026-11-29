@@ -404,6 +404,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.91,
     "video_file": "podcast_ep45_20261128_214915.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 46,
+    "topic": "The Cognitive Forge: Shaping Your Inner Monologue for Resilience and Clarity",
+    "date": "2026-11-29T22:12:26.378548",
+    "duration_sec": 1396.85,
+    "duration_min": 23.28,
+    "video_file": "podcast_ep46_20261129_215251.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
