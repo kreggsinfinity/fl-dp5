@@ -413,6 +413,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.28,
     "video_file": "podcast_ep46_20261129_215251.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 47,
+    "topic": "The Echo Chamber Effect: Navigating Diverse Perspectives Beyond Your Own Bubble",
+    "date": "2026-12-01T05:03:50.842801",
+    "duration_sec": 1426.75,
+    "duration_min": 23.78,
+    "video_file": "podcast_ep47_20261201_045013.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
