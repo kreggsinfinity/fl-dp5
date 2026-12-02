@@ -421,5 +421,14 @@
     "duration_min": 23.78,
     "video_file": "podcast_ep47_20261201_045013.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 48,
+    "topic": "The Art of Unlearning: Releasing Cognitive Baggage for Intellectual Growth",
+    "date": "2026-12-02T12:48:54.772124",
+    "duration_sec": 1396.13,
+    "duration_min": 23.27,
+    "video_file": "podcast_ep48_20261202_123612.mp4",
+    "platform": "None"
   }
 ]
