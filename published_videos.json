@@ -430,5 +430,14 @@
     "duration_min": 23.27,
     "video_file": "podcast_ep48_20261202_123612.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "Why We Make Irrational Decisions",
+    "date": "2026-12-03T16:56:42.704057",
+    "duration_sec": 1442.64,
+    "duration_min": 24.04,
+    "video_file": "podcast_ep49_20261203_164356.mp4",
+    "platform": "None"
   }
 ]
