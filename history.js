@@ -440,6 +440,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.04,
     "video_file": "podcast_ep49_20261203_164356.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "The Architect of Attention: Mastering the Art of Focused Listening in a Distracted World",
+    "date": "2026-12-04T22:21:59.790841",
+    "duration_sec": 1455.58,
+    "duration_min": 24.26,
+    "video_file": "podcast_ep50_20261204_220600.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
