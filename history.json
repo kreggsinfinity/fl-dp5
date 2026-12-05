@@ -448,5 +448,14 @@
     "duration_min": 24.26,
     "video_file": "podcast_ep50_20261204_220600.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 51,
+    "topic": "The Art of Intellectual Agility: Adapting Your Language to Shifting Perspectives",
+    "date": "2026-12-05T22:15:19.624791",
+    "duration_sec": 1517.3,
+    "duration_min": 25.29,
+    "video_file": "podcast_ep51_20261205_215814.mp4",
+    "platform": "None"
   }
 ]
