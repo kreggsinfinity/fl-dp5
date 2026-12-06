@@ -458,6 +458,15 @@ const PODCAST_HISTORY = [
     "duration_min": 25.29,
     "video_file": "podcast_ep51_20261205_215814.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 52,
+    "topic": "The Cognitive Tapestry: Weaving Nuance and Precision into Everyday English",
+    "date": "2026-12-06T22:11:56.862076",
+    "duration_sec": 1367.86,
+    "duration_min": 22.8,
+    "video_file": "podcast_ep52_20261206_215948.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
