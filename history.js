@@ -467,6 +467,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.8,
     "video_file": "podcast_ep52_20261206_215948.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 53,
+    "topic": "The Cognitive Chameleon: Adapting Your Language for Maximum Impact",
+    "date": "2026-12-08T03:57:49.184328",
+    "duration_sec": 1427.04,
+    "duration_min": 23.78,
+    "video_file": "podcast_ep53_20261208_034126.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
