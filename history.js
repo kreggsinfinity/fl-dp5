@@ -485,6 +485,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.31,
     "video_file": "podcast_ep54_20261209_005326.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 55,
+    "topic": "The Narrative Architect: Crafting Compelling Personal Stories for Deeper Connection",
+    "date": "2026-12-10T05:27:02.742723",
+    "duration_sec": 1314.58,
+    "duration_min": 21.91,
+    "video_file": "podcast_ep55_20261210_050925.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
