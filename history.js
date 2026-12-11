@@ -494,6 +494,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.91,
     "video_file": "podcast_ep55_20261210_050925.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 56,
+    "topic": "The Art of Meaningful Conversation",
+    "date": "2026-12-11T07:34:29.716781",
+    "duration_sec": 1470.6,
+    "duration_min": 24.51,
+    "video_file": "podcast_ep56_20261211_071311.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
