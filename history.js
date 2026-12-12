@@ -503,6 +503,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.51,
     "video_file": "podcast_ep56_20261211_071311.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "The Architect of Acknowledgment: Mastering the Art of Validation in Dialogue",
+    "date": "2026-12-12T07:27:47.437866",
+    "duration_sec": 1370.57,
+    "duration_min": 22.84,
+    "video_file": "podcast_ep57_20261212_070913.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
