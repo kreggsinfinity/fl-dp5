@@ -512,6 +512,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.84,
     "video_file": "podcast_ep57_20261212_070913.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 58,
+    "topic": "The Art of the Unsaid: Mastering the Power of Implied Meaning in Intellectual Discourse",
+    "date": "2026-12-13T05:55:48.978945",
+    "duration_sec": 1350.91,
+    "duration_min": 22.52,
+    "video_file": "podcast_ep58_20261213_054106.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
