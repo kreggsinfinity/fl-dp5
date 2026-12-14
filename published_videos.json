@@ -520,5 +520,14 @@
     "duration_min": 22.52,
     "video_file": "podcast_ep58_20261213_054106.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "The Art of the Intellectual Pivot: Gracefully Shifting Perspectives in Conversation",
+    "date": "2026-12-14T05:24:05.702388",
+    "duration_sec": 1423.39,
+    "duration_min": 23.72,
+    "video_file": "podcast_ep59_20261214_051116.mp4",
+    "platform": "None"
   }
 ]
