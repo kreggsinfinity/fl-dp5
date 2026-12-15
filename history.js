@@ -530,6 +530,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.72,
     "video_file": "podcast_ep59_20261214_051116.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 60,
+    "topic": "The Art of the Intellectual Tightrope: Balancing Certainty and Doubt in Your Arguments",
+    "date": "2026-12-15T11:49:51.128174",
+    "duration_sec": 1374.17,
+    "duration_min": 22.9,
+    "video_file": "podcast_ep60_20261215_113521.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
