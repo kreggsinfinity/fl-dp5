@@ -539,6 +539,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.9,
     "video_file": "podcast_ep60_20261215_113521.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "The Lexical Alchemist: Transmuting Complex Thoughts into Elegant English",
+    "date": "2026-12-16T07:22:26.191021",
+    "duration_sec": 1384.87,
+    "duration_min": 23.08,
+    "video_file": "podcast_ep61_20261216_070511.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
