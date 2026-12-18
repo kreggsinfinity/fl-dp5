@@ -557,6 +557,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.46,
     "video_file": "podcast_ep62_20261217_191117.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "The Cognitive Aligner: Harmonizing Thought, Language, and Action for Authentic Expression",
+    "date": "2026-12-18T19:27:08.671306",
+    "duration_sec": 1327.3,
+    "duration_min": 22.12,
+    "video_file": "podcast_ep63_20261218_190756.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
