@@ -566,6 +566,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.12,
     "video_file": "podcast_ep63_20261218_190756.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 64,
+    "topic": "The Cognitive Cartographer: Mapping the Terrain of 'What If' for Proactive Decision-Making",
+    "date": "2026-12-19T18:55:12.756617",
+    "duration_sec": 1409.26,
+    "duration_min": 23.49,
+    "video_file": "podcast_ep64_20261219_183944.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
