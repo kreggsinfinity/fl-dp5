@@ -574,5 +574,14 @@
     "duration_min": 23.49,
     "video_file": "podcast_ep64_20261219_183944.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 65,
+    "topic": "Books That Reshape How We Think",
+    "date": "2026-12-20T19:01:20.671622",
+    "duration_sec": 1440.24,
+    "duration_min": 24.0,
+    "video_file": "podcast_ep65_20261220_184123.mp4",
+    "platform": "None"
   }
 ]
