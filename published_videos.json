@@ -583,5 +583,14 @@
     "duration_min": 24.0,
     "video_file": "podcast_ep65_20261220_184123.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 66,
+    "topic": "The Cognitive Architect: Building Persuasive Arguments with Precision and Purpose",
+    "date": "2026-12-21T22:30:13.954269",
+    "duration_sec": 1396.2,
+    "duration_min": 23.27,
+    "video_file": "podcast_ep66_20261221_221047.mp4",
+    "platform": "None"
   }
 ]
