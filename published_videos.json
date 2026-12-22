@@ -592,5 +592,14 @@
     "duration_min": 23.27,
     "video_file": "podcast_ep66_20261221_221047.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 67,
+    "topic": "The Eloquence of Silence: Mastering the Power of Pauses and Pauses for Deeper Understanding",
+    "date": "2026-12-22T20:44:10.565183",
+    "duration_sec": 1386.14,
+    "duration_min": 23.1,
+    "video_file": "podcast_ep67_20261222_202852.mp4",
+    "platform": "None"
   }
 ]
