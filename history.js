@@ -602,6 +602,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.1,
     "video_file": "podcast_ep67_20261222_202852.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 68,
+    "topic": "The Linguistic Leverage: Mastering the Art of Strategic Questioning for Insight",
+    "date": "2026-12-23T20:22:36.470298",
+    "duration_sec": 1361.62,
+    "duration_min": 22.69,
+    "video_file": "podcast_ep68_20261223_200322.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
