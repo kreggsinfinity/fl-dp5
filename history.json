@@ -610,5 +610,14 @@
     "duration_min": 22.69,
     "video_file": "podcast_ep68_20261223_200322.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 69,
+    "topic": "The Cognitive Compass: Navigating the Labyrinth of 'Why' with Precision",
+    "date": "2026-12-24T20:21:36.745501",
+    "duration_sec": 1509.58,
+    "duration_min": 25.16,
+    "video_file": "podcast_ep69_20261224_200537.mp4",
+    "platform": "None"
   }
 ]
