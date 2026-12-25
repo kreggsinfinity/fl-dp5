@@ -619,5 +619,14 @@
     "duration_min": 25.16,
     "video_file": "podcast_ep69_20261224_200537.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 70,
+    "topic": "The Cognitive Alchemist: Transmuting Ephemeral Ideas into Concrete Communication",
+    "date": "2026-12-25T20:14:20.417908",
+    "duration_sec": 1336.41,
+    "duration_min": 22.27,
+    "video_file": "podcast_ep70_20261225_195922.mp4",
+    "platform": "None"
   }
 ]
