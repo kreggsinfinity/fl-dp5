@@ -629,6 +629,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.27,
     "video_file": "podcast_ep70_20261225_195922.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 71,
+    "topic": "The Semantic Architect: Constructing Meaning with Prepositional Precision",
+    "date": "2026-12-26T19:20:09.950044",
+    "duration_sec": 1342.01,
+    "duration_min": 22.37,
+    "video_file": "podcast_ep71_20261226_185906.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
